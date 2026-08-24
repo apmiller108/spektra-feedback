@@ -1,0 +1,40 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Nothing crashed, but something was confusing, slow, tedious, or just
+        felt wrong. This is the most valuable category in the repo and the one
+        people are most likely to talk themselves out of posting in. Post it.
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What felt wrong?
+      description: Vague is fine. "I couldn't work out what the map was telling me" is a real report.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where in the app?
+      options:
+        - Install and first launch
+        - Connecting my library
+        - Waiting on analysis
+        - The Observatory map
+        - Setting anchors / plotting a course
+        - Auditioning tracks
+        - Exporting a playlist
+        - Settings
+        - Somewhere else
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+      description: If you know. If you only know it felt off, leave this blank.
+    validations:
+      required: false

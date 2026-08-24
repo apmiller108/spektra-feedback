@@ -1,0 +1,56 @@
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before filing, check the [known limits](https://getspektra.app/beta) —
+        Mixxx-only libraries, the unsigned Windows installer, manual macOS
+        updates and the long first analysis pass are all already known.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, what you got instead.
+      placeholder: I clicked a star on the map and...
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Spektra version
+      description: Settings → About
+      placeholder: "0.8.3"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Windows
+        - Linux (AppImage)
+        - Linux (deb)
+    validations:
+      required: true
+
+  - type: input
+    id: library-size
+    attributes:
+      label: Roughly how many tracks in your library?
+      description: Order of magnitude is fine. Plenty of things only break at scale.
+      placeholder: "~8,000"
+    validations:
+      required: false
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Can you make it happen again?
+      description: If there are steps that reproduce it, list them. If it was a one-off, say so — that's still worth knowing.
+    validations:
+      required: false

@@ -1,0 +1,34 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The whole point of Spektra is the track you already owned and had
+        never heard in that context. If it turned something up, this is where
+        it goes.
+
+  - type: textarea
+    id: find
+    attributes:
+      label: What did you find?
+      description: The track, the pairing, the stretch of the map you didn't expect. No need to name anything you'd rather keep to yourself.
+    validations:
+      required: true
+
+  - type: textarea
+    id: how
+    attributes:
+      label: How did you get there?
+      description: Which anchors, what course, what you were listening for. Helps work out which parts are actually doing the work.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: quote-permission
+    attributes:
+      label: Permission to quote
+      description: Entirely optional, and saying no changes nothing about your beta access or your free v1 license.
+      options:
+        - label: You may quote this on the Spektra site, crediting my GitHub username.
+          required: false
+        - label: You may quote this on the Spektra site, but keep me anonymous.
+          required: false
