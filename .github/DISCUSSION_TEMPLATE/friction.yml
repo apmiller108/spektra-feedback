@@ -3,8 +3,7 @@ body:
     attributes:
       value: |
         Nothing crashed, but something was confusing, slow, tedious, or just
-        felt wrong. This is the most valuable category in the repo and the one
-        people are most likely to talk themselves out of posting in. Post it.
+        felt wrong.
 
   - type: textarea
     id: what

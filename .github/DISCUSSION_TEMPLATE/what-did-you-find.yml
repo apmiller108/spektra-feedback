@@ -2,9 +2,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        The whole point of Spektra is the track you already owned and had
-        never heard in that context. If it turned something up, this is where
-        it goes.
+        What worked? What did you discover? If it turned something up, this is where it goes.
 
   - type: textarea
     id: find
